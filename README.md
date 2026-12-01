@@ -14,3 +14,5 @@ Apresenta cinco indicadores de desempenho, a evolução mensal da receita líqui
 ## Dashboard Analítico
 
 Permite explorar a relação entre investimento e receita por campanha, o lucro de contribuição por categoria, o desempenho de influenciadores, o ranking de produtos e a evolução dos pedidos concluídos. Abra a segunda página do arquivo no Power BI Desktop para interagir com os gráficos e filtros.
+
+![Prévia do Dashboard Analítico da UrbanStyle](./dashboard-analitico.png)
