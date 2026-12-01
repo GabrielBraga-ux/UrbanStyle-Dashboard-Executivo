@@ -1,9 +1,16 @@
-# UrbanStyle · Dashboard Executivo
+# UrbanStyle · Dashboards Executivo e Analítico
 
-Este dashboard em Power BI acompanha as vendas e a rentabilidade da UrbanStyle, um e-commerce fictício de moda. Com 10 mil registros de janeiro de 2025 a outubro de 2026, o painel mostra como a receita evoluiu mês a mês, quais categorias geraram mais receita e quanto cada canal de marketing contribuiu para o resultado.
+Projeto de visualização de dados em Power BI sobre o desempenho de um e-commerce de moda, de janeiro de 2025 a outubro de 2026.
 
-No período, a UrbanStyle registrou **R$ 9,28 milhões em receita líquida** e **51.586 pedidos concluídos**. A margem de contribuição ficou em **−0,31%**. Moda Feminina liderou em receita, e Google Ads apresentou a maior perda de contribuição entre os canais analisados.
+- [Baixar o relatório interativo com as duas páginas (.pbix)](./UrbanStyle%20-%20Dashboard%20Executivo%20Gabriel%20Braga%20Ledo%20Luduvico.pbix?raw=true)
+- [Ler as justificativas dos dois dashboards (.pdf)](./UrbanStyle%20-%20Justificativas%20dos%20Dashboards.pdf)
 
-![Dashboard executivo da UrbanStyle com cinco indicadores, evolução mensal da receita, receita por categoria e lucro de contribuição por canal.](./dashboard.png)
+## Dashboard Executivo
 
-Janeiro de 2025 a outubro de 2026 · [Ampliar o painel](./dashboard.png) · [Baixar o relatório interativo para o Power BI Desktop](./UrbanStyle%20-%20Dashboard%20Executivo%20Gabriel%20Braga%20Ledo%20Luduvico.pbix?raw=true)
+Apresenta cinco indicadores de desempenho, a evolução mensal da receita líquida, a receita por categoria e o lucro de contribuição por canal.
+
+![Prévia do Dashboard Executivo da UrbanStyle](./dashboard.png)
+
+## Dashboard Analítico
+
+Permite explorar a relação entre investimento e receita por campanha, o lucro de contribuição por categoria, o desempenho de influenciadores, o ranking de produtos e a evolução dos pedidos concluídos. Abra a segunda página do arquivo no Power BI Desktop para interagir com os gráficos e filtros.
